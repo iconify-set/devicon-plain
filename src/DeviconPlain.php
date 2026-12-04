@@ -217,6 +217,9 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:backbonejs-wordmark */
     case BackbonejsWordmark = 'devicon-plain:backbonejs-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:backstage-wordmark */
+    case BackstageWordmark = 'devicon-plain:backstage-wordmark';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:bash */
     case Bash = 'devicon-plain:bash';
 
@@ -489,6 +492,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:cypressio-wordmark */
     case CypressioWordmark = 'devicon-plain:cypressio-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:dapr */
+    case Dapr = 'devicon-plain:dapr';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:dapr-wordmark */
+    case DaprWordmark = 'devicon-plain:dapr-wordmark';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:dart */
     case Dart = 'devicon-plain:dart';
@@ -898,6 +907,9 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:google-wordmark */
     case GoogleWordmark = 'devicon-plain:google-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:googleanalytics */
+    case Googleanalytics = 'devicon-plain:googleanalytics';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:googleappscript */
     case Googleappscript = 'devicon-plain:googleappscript';
 
@@ -909,6 +921,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:googlecolab */
     case Googlecolab = 'devicon-plain:googlecolab';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:goravel */
+    case Goravel = 'devicon-plain:goravel';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:goravel-wordmark */
+    case GoravelWordmark = 'devicon-plain:goravel-wordmark';
 
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
@@ -957,6 +975,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:grunt-wordmark */
     case GruntWordmark = 'devicon-plain:grunt-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:gstreamer */
+    case Gstreamer = 'devicon-plain:gstreamer';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:gstreamer-wordmark */
+    case GstreamerWordmark = 'devicon-plain:gstreamer-wordmark';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:gulp */
     case Gulp = 'devicon-plain:gulp';
@@ -1321,6 +1345,9 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:laraveljetstream-wordmark */
     case LaraveljetstreamWordmark = 'devicon-plain:laraveljetstream-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:lean4-wordmark */
+    case Lean4Wordmark = 'devicon-plain:lean4-wordmark';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:leetcode */
     case Leetcode = 'devicon-plain:leetcode';
 
@@ -1353,6 +1380,9 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:linuxmint-wordmark */
     case LinuxmintWordmark = 'devicon-plain:linuxmint-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:livekit */
+    case Livekit = 'devicon-plain:livekit';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:livewire */
     case Livewire = 'devicon-plain:livewire';
@@ -1950,6 +1980,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:pycharm-wordmark */
     case PycharmWordmark = 'devicon-plain:pycharm-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:pygame */
+    case Pygame = 'devicon-plain:pygame';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:pygame-wordmark */
+    case PygameWordmark = 'devicon-plain:pygame-wordmark';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:pypi */
     case Pypi = 'devicon-plain:pypi';
