@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `devicon-plain` |
-| Icons | 860 |
+| Icons | 864 |
 | Deprecated icons | 30 (hidden by Iconify, still rendered) |
 | Author | [konpa](https://github.com/devicons/devicon/tree/master) |
 | License | [MIT](https://github.com/devicons/devicon/blob/master/LICENSE) (`MIT`) |

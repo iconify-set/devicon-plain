@@ -883,6 +883,9 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:glitch */
     case Glitch = 'devicon-plain:glitch';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:glpi */
+    case Glpi = 'devicon-plain:glpi';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:gnuradio-wordmark */
     case GnuradioWordmark = 'devicon-plain:gnuradio-wordmark';
 
@@ -1269,6 +1272,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:kdeneon */
     case Kdeneon = 'devicon-plain:kdeneon';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:kdenlive */
+    case Kdenlive = 'devicon-plain:kdenlive';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:kdenlive-wordmark */
+    case KdenliveWordmark = 'devicon-plain:kdenlive-wordmark';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:keras */
     case Keras = 'devicon-plain:keras';
@@ -1872,6 +1881,9 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:polygon-wordmark */
     case PolygonWordmark = 'devicon-plain:polygon-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:pony */
+    case Pony = 'devicon-plain:pony';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:positron */
     case Positron = 'devicon-plain:positron';
