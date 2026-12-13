@@ -478,6 +478,9 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:css3-wordmark */
     case Css3Wordmark = 'devicon-plain:css3-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:cubase-wordmark */
+    case CubaseWordmark = 'devicon-plain:cubase-wordmark';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:cucumber */
     case Cucumber = 'devicon-plain:cucumber';
 
@@ -1171,6 +1174,12 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:jekyll-wordmark */
     case JekyllWordmark = 'devicon-plain:jekyll-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:jellyfin */
+    case Jellyfin = 'devicon-plain:jellyfin';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:jellyfin-wordmark */
+    case JellyfinWordmark = 'devicon-plain:jellyfin-wordmark';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:jenkins */
     case Jenkins = 'devicon-plain:jenkins';
 
@@ -1849,6 +1858,12 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:pixijs-wordmark */
     case PixijsWordmark = 'devicon-plain:pixijs-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:plausible */
+    case Plausible = 'devicon-plain:plausible';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:plausible-wordmark */
+    case PlausibleWordmark = 'devicon-plain:plausible-wordmark';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:playwright */
     case Playwright = 'devicon-plain:playwright';
 
@@ -2278,6 +2293,12 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:sonarqubecloud-wordmark */
     case SonarqubecloudWordmark = 'devicon-plain:sonarqubecloud-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:sonarqubecommunitybuild-wordmark */
+    case SonarqubecommunitybuildWordmark = 'devicon-plain:sonarqubecommunitybuild-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:sonarqubeforide-wordmark */
+    case SonarqubeforideWordmark = 'devicon-plain:sonarqubeforide-wordmark';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:sourceengine */
     case Sourceengine = 'devicon-plain:sourceengine';
 
@@ -2344,6 +2365,12 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:starship-wordmark */
     case StarshipWordmark = 'devicon-plain:starship-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:statamic */
+    case Statamic = 'devicon-plain:statamic';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:statamic-wordmark */
+    case StatamicWordmark = 'devicon-plain:statamic-wordmark';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:statuspage */
     case Statuspage = 'devicon-plain:statuspage';
 
@@ -2400,6 +2427,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:svelte-wordmark */
     case SvelteWordmark = 'devicon-plain:svelte-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:svg */
+    case Svg = 'devicon-plain:svg';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:svg-wordmark */
+    case SvgWordmark = 'devicon-plain:svg-wordmark';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:svgo */
     case Svgo = 'devicon-plain:svgo';
@@ -2745,6 +2778,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:xampp */
     case Xampp = 'devicon-plain:xampp';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:xarray */
+    case Xarray = 'devicon-plain:xarray';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:xarray-wordmark */
+    case XarrayWordmark = 'devicon-plain:xarray-wordmark';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:xcode */
     case Xcode = 'devicon-plain:xcode';
