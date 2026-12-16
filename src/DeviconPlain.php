@@ -1729,6 +1729,9 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:objectivec */
     case Objectivec = 'devicon-plain:objectivec';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:obsidian */
+    case Obsidian = 'devicon-plain:obsidian';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:ocaml */
     case Ocaml = 'devicon-plain:ocaml';
 
@@ -1770,6 +1773,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:opengl */
     case Opengl = 'devicon-plain:opengl';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:openshift */
+    case Openshift = 'devicon-plain:openshift';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:openshift-wordmark */
+    case OpenshiftWordmark = 'devicon-plain:openshift-wordmark';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:openstack-wordmark */
     case OpenstackWordmark = 'devicon-plain:openstack-wordmark';
