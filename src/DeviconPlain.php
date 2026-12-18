@@ -286,10 +286,7 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:burpsuite-wordmark */
     case BurpsuiteWordmark = 'devicon-plain:burpsuite-wordmark';
 
-    /**
-     * @deprecated Iconify removed this icon from the set but still serves it.
-     * @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:c
-     */
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:c */
     case C = 'devicon-plain:c';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:cachyos */
@@ -354,6 +351,12 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:chrome-wordmark */
     case ChromeWordmark = 'devicon-plain:chrome-wordmark';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:circle */
+    case Circle = 'devicon-plain:circle';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:circle-wordmark */
+    case CircleWordmark = 'devicon-plain:circle-wordmark';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:circleci */
     case Circleci = 'devicon-plain:circleci';
@@ -937,6 +940,9 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:goravel-wordmark */
     case GoravelWordmark = 'devicon-plain:goravel-wordmark';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:gorm */
+    case Gorm = 'devicon-plain:gorm';
+
     /**
      * @deprecated Iconify removed this icon from the set but still serves it.
      * @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:gradle
@@ -1282,6 +1288,12 @@ enum DeviconPlain: string
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:kate */
     case Kate = 'devicon-plain:kate';
 
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:kcl */
+    case Kcl = 'devicon-plain:kcl';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:kcl-wordmark */
+    case KclWordmark = 'devicon-plain:kcl-wordmark';
+
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:kdeneon */
     case Kdeneon = 'devicon-plain:kdeneon';
 
@@ -1491,6 +1503,9 @@ enum DeviconPlain: string
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:metabase */
     case Metabase = 'devicon-plain:metabase';
+
+    /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:metasploit */
+    case Metasploit = 'devicon-plain:metasploit';
 
     /** @see https://icones.js.org/collection/devicon-plain?icon=devicon-plain:meteor */
     case Meteor = 'devicon-plain:meteor';

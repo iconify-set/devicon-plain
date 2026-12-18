@@ -15,6 +15,8 @@ composer require iconify-set/devicon-plain
 
 ## Usage
 
+This package ties in seamlessly with the [Laravel Iconify API](https://github.com/abetwothree/laravel-iconify-api) for rendering icons in a Laravel application. However, this package also works standalone for your personal use as needed.
+
 Each icon is a case of the string-backed `IconifySet\DeviconPlain` enum. The case value is the full Iconify icon name.
 
 ```php
@@ -47,8 +49,8 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `devicon-plain` |
-| Icons | 884 |
-| Deprecated icons | 30 (hidden by Iconify, still rendered) |
+| Icons | 891 |
+| Deprecated icons | 29 (hidden by Iconify, still rendered) |
 | Author | [konpa](https://github.com/devicons/devicon/tree/master) |
 | License | [MIT](https://github.com/devicons/devicon/blob/master/LICENSE) (`MIT`) |
 | Category | Programming |
